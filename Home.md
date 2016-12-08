@@ -8,7 +8,7 @@ class ExamplePage(PageObject):
     def define_elements(self):
         self.page_url = 'http://pageurl'
         self.button(name='example_save', identifier={'css': "[type='submit']"})
-        self.table(name='example_table', identifier={ 'id': 'example_id')
+        self.table(name='example_table', identifier={ 'id': 'example_id'})
 
     def initialize_page(self):
         # wait for the submit button to be present
